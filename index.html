@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgi Arşivi - Yapay Zeka ve Hileler</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>Bilgi Arşivi</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Ana Sayfa</a>
+                <a href="#about">Hakkımızda</a>
+                <a href="#content">İçerikler</a>
+                <a href="#contact">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch" data-text="Yapay Zeka & Hileler">
+                    Yapay Zeka & Hileler
+                </h1>
+                <p class="subtitle">En güncel yapay zeka araçları, hileler ve ipuçları</p>
+                <div class="cta-buttons">
+                    <a href="https://www.youtube.com/@bilgiar%C5%9Fivi-i4s" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-youtube"></i> Kanalımıza Abone Ol
+                    </a>
+                    <a href="#content" class="btn btn-secondary">
+                        <i class="fas fa-arrow-down"></i> Keşfet
+                    </a>
+                </div>
+            </div>
+            <div class="stats-card">
+                <div class="stat-item featured">
+                    <div class="stat-icon-large">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="subscriber-count" class="count-number">Yükleniyor...</h3>
+                        <p class="stat-label">Abone</p>
+                        <div class="stat-badge">
+                            <i class="fas fa-fire"></i> Canlı
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Neler Yapıyoruz?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Yapay Zeka Araçları</h3>
+                    <p>En güncel yapay zeka teknolojilerini, araçlarını ve kullanım yöntemlerini keşfedin.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Hileler & İpuçları</h3>
+                    <p>Programlama, yazılım ve teknoloji dünyasından pratik hileler ve ipuçları.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Hızlı Çözümler</h3>
+                    <p>Günlük hayatta karşılaştığınız sorunlara hızlı ve etkili çözümler.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Eğitici İçerikler</h3>
+                    <p>Adım adım anlatımlarla öğrenmeyi kolaylaştıran eğitici videolar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section id="content" class="content">
+        <div class="container">
+            <h2 class="section-title">Son İçerikler</h2>
+            <div id="latest-videos" class="videos-grid">
+                <div class="video-card loading">
+                    <div class="video-thumbnail">
+                        <div class="skeleton"></div>
+                    </div>
+                    <div class="video-info">
+                        <div class="skeleton-text"></div>
+                        <div class="skeleton-text short"></div>
+                    </div>
+                </div>
+                <div class="video-card loading">
+                    <div class="video-thumbnail">
+                        <div class="skeleton"></div>
+                    </div>
+                    <div class="video-info">
+                        <div class="skeleton-text"></div>
+                        <div class="skeleton-text short"></div>
+                    </div>
+                </div>
+                <div class="video-card loading">
+                    <div class="video-thumbnail">
+                        <div class="skeleton"></div>
+                    </div>
+                    <div class="video-info">
+                        <div class="skeleton-text"></div>
+                        <div class="skeleton-text short"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">İletişim</h2>
+            <div class="contact-content">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Kanalımız</h3>
+                    <p>En güncel içerikler için kanalımıza abone olun</p>
+                    <a href="https://www.youtube.com/@bilgiar%C5%9Fivi-i4s" target="_blank" class="btn btn-primary">
+                        Kanalı Ziyaret Et
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bilgi Arşivi</h3>
+                    <p>Yapay zeka ve teknoloji dünyasından en güncel bilgiler</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hızlı Linkler</h3>
+                    <ul>
+                        <li><a href="#home">Ana Sayfa</a></li>
+                        <li><a href="#about">Hakkımızda</a></li>
+                        <li><a href="#content">İçerikler</a></li>
+                        <li><a href="#contact">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Sosyal Medya</h3>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@bilgiar%C5%9Fivi-i4s" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bilgi Arşivi. Tüm hakları saklıdır.</p>
+                <p class="refresh-info">Sayfa her 1 saatte otomatik yenilenir</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auto Refresh Notification -->
+    <div id="refresh-notification" class="refresh-notification">
+        <i class="fas fa-sync-alt"></i>
+        <span>Sayfa yenileniyor...</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
